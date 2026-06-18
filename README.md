@@ -77,14 +77,6 @@ http://localhost:8501
 6. Sends context and question to Gemini AI.
 7. Displays the answer in Streamlit.
 
-## Future Improvements
-
-* Upload PDF from UI
-* Multiple PDF support
-* Chat history
-* Source citations
-* Better retrieval using RAG
-
 ## Author
 
 Akshara Kaushik
